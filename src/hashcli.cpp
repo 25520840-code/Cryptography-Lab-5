@@ -1,4 +1,4 @@
-#include "nt_hash.hpp"
+#include "nt_hash.h"
 #include <algorithm>
 #include <charconv>
 #include <chrono>

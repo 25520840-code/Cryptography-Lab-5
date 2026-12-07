@@ -1,6 +1,6 @@
 // Lab 05, section 2.3. Digest implementation using OpenSSL EVP.
 #define NT_HASH_BUILD
-#include "nt_hash.hpp"
+#include "nt_hash.h"
 #include <openssl/evp.h>
 #include <openssl/crypto.h>
 #include <cstdio>

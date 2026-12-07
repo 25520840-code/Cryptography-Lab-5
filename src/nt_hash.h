@@ -1,6 +1,6 @@
 /* NT2205 Lab 05: tiny hash library on top of OpenSSL EVP. */
-#ifndef NT_HASH_HPP
-#define NT_HASH_HPP
+#ifndef NT_HASH_H
+#define NT_HASH_H
 
 #include <stddef.h>
 

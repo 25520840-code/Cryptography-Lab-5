@@ -2,3 +2,5 @@
 /output/
 /out/
 /CMakeUserPresets.json
+/pki/*.key
+__pycache__/
