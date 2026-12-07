@@ -1,0 +1,15 @@
+{
+  "configurations": [
+    {
+      "name": "Windows MinGW x64",
+      "compilerPath": "C:/msys64/mingw64/bin/g++.exe",
+      "intelliSenseMode": "windows-gcc-x64",
+      "cppStandard": "c++17",
+      "includePath": [
+        "${workspaceFolder}/src",
+        "T:/Tools/openssl4.1/gcc/include"
+      ]
+    }
+  ],
+  "version": 4
+}
